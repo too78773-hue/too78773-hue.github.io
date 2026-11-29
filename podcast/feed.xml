@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Hướng dẫn tải ứng dụng iOS/Android an toàn và cách xử lý lỗi không truy cập được link</title>
+      <link>https://znakomstvanu.com/</link>
+      <guid isPermaLink="false">ep-20261129-7a350f</guid>
+      <pubDate>Sun, 29 Nov 2026 00:31:00 +0000</pubDate>
+      <description><![CDATA[<p>Giới thiệu chung Trong quá trình sử dụng điện thoại thông minh, nhiều người dùng gặp khó khăn khi tải ứng dụng từ nguồn bên ngoài hoặc không truy cập được một liên kết cụ thể. Bài viết này tập trung vào các nguyên tắc kỹ thuật trung lập giúp bạn tải ứng dụng an toàn trên cả iOS lẫn Android, đồng thời hướng dẫn cách chẩn đoán và khắc phục lỗi không mở được link — một vấn đề thường liên quan đến DNS, mạng di động hoặc cấu hình trình duyệt. Nguyên tắc tải ứng dụng an toàn trên iOS và Android Với An</p><p>Reference (quay hủ): <a href="https://znakomstvanu.com/">https://znakomstvanu.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261129-7a350f-h-ng-d-n-t-i-ng-d-ng-ios-android-an-to-n.mp3" length="321238" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tối ưu hiệu năng web di động: DNS 1.1.1.1, kết nối mạng và bảo mật site tĩnh</title>
       <link>https://novapulse24.com/</link>
       <guid isPermaLink="false">ep-20261128-504857</guid>
