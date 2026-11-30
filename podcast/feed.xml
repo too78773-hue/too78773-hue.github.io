@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Ghi chú kỹ thuật: hiệu năng web, DNS 1.1.1.1, tải ứng dụng an toàn và xử lý liên kết lỗi</title>
+      <link>https://znakomstvanu.com/</link>
+      <guid isPermaLink="false">ep-20261130-fc2bfb</guid>
+      <pubDate>Mon, 30 Nov 2026 00:31:04 +0000</pubDate>
+      <description><![CDATA[<p>Ghi chú này tổng hợp các bước thực hành để cải thiện hiệu năng web, kiểm tra kết nối di động, tải ứng dụng iOS/Android an toàn và xử lý tình huống không truy cập được liên kết. Nội dung giữ hướng trung lập, tập trung vào kiểm tra kỹ thuật, đo lường và đối chiếu nguồn chính thức; không thay thế tài liệu của nhà phát hành hoặc chính sách bảo mật của tổ chức. Tối ưu hiệu năng web trước khi xử lý sự cố Bắt đầu bằng việc đo lường thay vì đoán. Dùng dữ liệu hiện trường và dữ liệu phòng thí nghiệm để x</p><p>Reference (game nổ hũ uy tín 2026): <a href="https://znakomstvanu.com/">https://znakomstvanu.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261130-fc2bfb-ghi-ch-k-thu-t-hi-u-n-ng-web-dns-1-1-1-1.mp3" length="321239" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Hướng dẫn tối ưu kết nối web: DNS, bảo mật static site và quản lý tài nguyên số</title>
       <link>https://yuzexinxikej.com/</link>
       <guid isPermaLink="false">ep-20261129-12bd24</guid>
