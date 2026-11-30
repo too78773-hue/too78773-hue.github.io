@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Ghi chú kỹ thuật: hiệu năng web, DNS 1.1.1.1, kết nối di động và bảo mật site tĩnh</title>
+      <link>https://yuzexinxikej.com/</link>
+      <guid isPermaLink="false">ep-20261130-fa8e9e</guid>
+      <pubDate>Mon, 30 Nov 2026 03:15:42 +0000</pubDate>
+      <description><![CDATA[<p>Mục tiêu và cách đo Một ghi chú kỹ thuật hữu ích cho việc xuất bản trên podcast.github.io nên bắt đầu bằng mục tiêu đo lường rõ ràng thay vì chạy theo điểm số. Với web performance, cần tách ba nhóm chỉ số: cảm nhận tải trang, độ ổn định giao diện và độ phản hồi khi tương tác. Các chỉ số thực dụng gồm LCP, INP, CLS, TTFB và tỷ lệ lỗi tài nguyên. Đo trên thiết bị di động thật, mạng 4G/5G và cả mạng chậm có độ trễ cao, vì điều kiện phòng thí nghiệm thường lạc quan hơn thực tế. Nên ghi lại baseline </p><p>Reference (quay hũ): <a href="https://yuzexinxikej.com/">https://yuzexinxikej.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261130-fa8e9e-ghi-ch-k-thu-t-hi-u-n-ng-web-dns-1-1-1-1.mp3" length="321230" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ghi chú kỹ thuật: hiệu năng web, DNS 1.1.1.1, tải ứng dụng an toàn và xử lý liên kết lỗi</title>
       <link>https://znakomstvanu.com/</link>
       <guid isPermaLink="false">ep-20261130-fc2bfb</guid>
