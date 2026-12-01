@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Phân Tích Hạ Tầng CDN Di Động &amp; Tối Ưu DNS 1.1.1.1 (01/12/2026) — novapulse24.com</title>
+      <link>https://novapulse24.com/</link>
+      <guid isPermaLink="false">ep-20261201-c58281</guid>
+      <pubDate>Tue, 01 Dec 2026 12:35:02 +0000</pubDate>
+      <description><![CDATA[<p>Ghi nhận thực tế lúc 20h30 ngày 01/12/2026 trên mạng 4G Viettel và 5G VNPT cho thấy độ trễ phản hồi đầu tiên (TTFB) giảm từ 220ms xuống còn 92ms khi kích hoạt giao thức HTTP/3 QUIC kết hợp nén Brotli ở tầng biên. Trong khung giờ cao điểm buổi tối, việc tối ưu đường truyền quyết định trực tiếp độ mượt của giao diện màn hình dọc. 1. Xử Lý Nghẽn Phân Giải Tên Miền Bằng DNS 1.1.1.1 (DoH) Khi cáp quang biển bảo trì, máy chủ DNS mặc định của nhà mạng đôi lúc lưu bản ghi cũ khiến trình duyệt mất 3–5 gi</p><p>Reference (nổ hũ miễn phí): <a href="https://novapulse24.com/">https://novapulse24.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261201-c58281-ph-n-t-ch-h-t-ng-cdn-di-ng-t-i-u-dns-1-1.mp3" length="321222" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tối ưu web tĩnh cho người dùng di động tại Việt Nam: DNS, kết nối và kiểm duyệt nguồn</title>
       <link>https://znakomstvanu.com/</link>
       <guid isPermaLink="false">ep-20261201-dca2df</guid>
