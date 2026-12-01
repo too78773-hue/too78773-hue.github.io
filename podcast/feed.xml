@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Tối ưu web tĩnh cho người dùng di động tại Việt Nam: DNS, kết nối và kiểm duyệt nguồn</title>
+      <link>https://znakomstvanu.com/</link>
+      <guid isPermaLink="false">ep-20261201-dca2df</guid>
+      <pubDate>Tue, 01 Dec 2026 00:31:21 +0000</pubDate>
+      <description><![CDATA[<p>Ghi chú kỹ thuật này dành cho việc xuất bản một trang tĩnh trên GitHub Pages hoặc hạ tầng tương tự, hướng đến người đọc dùng di động tại Việt Nam. Mục tiêu là giảm thời gian tải, ổn định kết nối, giữ bề mặt bảo mật tối thiểu và xây dựng quy trình kiểm duyệt nguồn tham khảo rõ ràng. Nội dung dưới đây không đánh giá, không quảng bá và không khuyến nghị bất kỳ dịch vụ hay danh mục trực tuyến cụ thể nào. Đo lường trước khi tối ưu Đừng bắt đầu bằng việc đổi DNS hay thêm thư viện. Hãy ghi lại hiện trạ</p><p>Reference (game danh bai đổi thưởng): <a href="https://znakomstvanu.com/">https://znakomstvanu.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261201-dca2df-t-i-u-web-t-nh-cho-ng-i-d-ng-di-ng-t-i-v.mp3" length="321238" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ghi chú kỹ thuật: hiệu năng web, DNS 1.1.1.1, kết nối di động và bảo mật site tĩnh</title>
       <link>https://yuzexinxikej.com/</link>
       <guid isPermaLink="false">ep-20261130-fa8e9e</guid>
