@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Cẩm nang kỹ thuật 2026: tối ưu web tĩnh, DNS 1.1.1.1 và trải nghiệm di động tại Việt Nam</title>
+      <link>https://vnhub24.com/</link>
+      <guid isPermaLink="false">ep-20261204-80bc3f</guid>
+      <pubDate>Fri, 04 Dec 2026 00:31:36 +0000</pubDate>
+      <description><![CDATA[<p>Bối cảnh và mục tiêu tối ưu Với người dùng Việt Nam, phần lớn lượt truy cập đến từ điện thoại, mạng chuyển vùng, Wi-Fi công cộng và gói dữ liệu có độ trễ biến động. Một trang tĩnh kiểu podcast.github.io có lợi thế lớn: ít phụ thuộc máy chủ, dễ CDN, ít bề mặt tấn công và chi phí vận hành thấp. Mục tiêu nên đặt theo Core Web Vitals: LCP dưới 2,5 giây trên 4G, INP dưới 200 mili giây, CLS gần 0, đồng thời giữ TTFB thấp nhờ edge cache. Thay vì đuổi theo thủ thuật, hãy đo trước bằng Lighthouse, WebPag</p><p>Reference (game tài xỉu online uy tín): <a href="https://vnhub24.com/">https://vnhub24.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261204-80bc3f-c-m-nang-k-thu-t-2026-t-i-u-web-t-nh-dns.mp3" length="321237" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>cẩm nang game bai đổi thưởng 2026: phân tích sảnh PG, JILI và kinh nghiệm tối ưu trên di động tại Việt Nam</title>
       <link>https://novapulse24.com/</link>
       <guid isPermaLink="false">ep-20261203-42a0a8</guid>
