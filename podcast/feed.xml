@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Ghi chú kỹ thuật: tối ưu kết nối di động, DNS 1.1.1.1 và an toàn site tĩnh cho độc giả Việt Nam</title>
+      <link>https://novapulse24.com/</link>
+      <guid isPermaLink="false">ep-20261207-be9b0f</guid>
+      <pubDate>Mon, 07 Dec 2026 00:30:39 +0000</pubDate>
+      <description><![CDATA[<p>Bối cảnh và mục tiêu thực hành Với người dùng Việt Nam, trải nghiệm web trên di động thường chịu ảnh hưởng bởi ba lớp: mạng truy cập, phân giải DNS và cách site tĩnh được phục vụ qua CDN. Một trang nhẹ vẫn có thể chậm nếu DNS resolver xa, TLS handshake lặp lại nhiều, cache-control chưa đúng hoặc tài nguyên bên thứ ba chặn render. Mục tiêu của ghi chú này là đưa ra quy trình kiểm tra trung lập, có thể lặp lại trên podcast.github.io hoặc bất kỳ static host nào: đo trước khi đổi, thay một biến mỗi </p><p>Reference (link vào nohu90 mới nhất): <a href="https://novapulse24.com/">https://novapulse24.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261207-be9b0f-ghi-ch-k-thu-t-t-i-u-k-t-n-i-di-ng-dns-1.mp3" length="321247" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>cẩm nang game tài xỉu uy tín 2026: phân tích sảnh PG, JILI và kinh nghiệm tối ưu trên di động tại Việt Nam</title>
       <link>https://znakomstvanu.com/</link>
       <guid isPermaLink="false">ep-20261205-5f3c53</guid>
