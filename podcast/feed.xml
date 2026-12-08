@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Tối ưu trải nghiệm web tĩnh trên di động: DNS, bảo mật và nguồn tham khảo có chọn lọc</title>
+      <link>https://znakomstvanu.com/</link>
+      <guid isPermaLink="false">ep-20261208-b71114</guid>
+      <pubDate>Tue, 08 Dec 2026 00:31:05 +0000</pubDate>
+      <description><![CDATA[<p>Ghi chú biên tập này hướng tới các đội nội dung số cần xuất bản chuyên mục tổng hợp nguồn giải trí tương tác cho năm 2026 theo cách trung lập, có thể kiểm chứng và thân thiện với di động tại Việt Nam. Trọng tâm không phải quảng bá một dịch vụ đơn lẻ, mà là cách trình bày thông tin sao cho nhanh, rõ, ít rủi ro pháp lý biên tập và dễ đọc trên mạng chậm. Khi người đọc mở trang bằng 4G biến động, mỗi 100 ms tăng thêm đều làm tăng khả năng rời bỏ; vì vậy hiệu năng, DNS, cache và cấu trúc nội dung nên</p><p>Reference (game bai đổi thưởng): <a href="https://znakomstvanu.com/">https://znakomstvanu.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261208-b71114-t-i-u-tr-i-nghi-m-web-t-nh-tr-n-di-ng-dn.mp3" length="321238" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ghi chú kỹ thuật: tối ưu kết nối di động, DNS 1.1.1.1 và an toàn site tĩnh cho độc giả Việt Nam</title>
       <link>https://novapulse24.com/</link>
       <guid isPermaLink="false">ep-20261207-be9b0f</guid>
