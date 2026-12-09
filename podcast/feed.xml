@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Ghi chú kỹ thuật: tối ưu web tĩnh, DNS 1.1.1.1 và kết nối di động tại Việt Nam</title>
+      <link>https://saigon88go.com/</link>
+      <guid isPermaLink="false">ep-20261209-e53be2</guid>
+      <pubDate>Wed, 09 Dec 2026 00:32:43 +0000</pubDate>
+      <description><![CDATA[<p>Phạm vi và nguyên tắc chung Ghi chú này tập trung vào vận hành trang tĩnh kiểu podcast.github.io, nơi phần lớn giá trị đến từ tốc độ tải, độ ổn định DNS, bảo mật đầu cuối và khả năng đọc trên màn hình nhỏ. Mục tiêu không phải làm đẹp hồ sơ kỹ thuật, mà là giảm số điểm có thể hỏng khi người dùng mở trang trên mạng di động biến động. Với site tĩnh, ranh giới trách nhiệm khá rõ: trình duyệt nhận HTML, CSS, JS, hình ảnh, âm thanh và dữ liệu công khai; vì vậy mọi thứ gửi xuống đều cần được đo, nén, k</p><p>Reference (nổ hũ): <a href="https://saigon88go.com/">https://saigon88go.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261209-e53be2-ghi-ch-k-thu-t-t-i-u-web-t-nh-dns-1-1-1.mp3" length="321226" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tối ưu trải nghiệm web tĩnh trên di động: DNS, bảo mật và nguồn tham khảo có chọn lọc</title>
       <link>https://znakomstvanu.com/</link>
       <guid isPermaLink="false">ep-20261208-b71114</guid>
