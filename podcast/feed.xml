@@ -20,6 +20,17 @@
     <itunes:category text="Technology" />
     <item>
       <title>Ghi chú kỹ thuật: tối ưu web tĩnh, DNS 1.1.1.1 và kết nối di động tại Việt Nam</title>
+      <link>https://znakomstvanu.com/</link>
+      <guid isPermaLink="false">ep-20261210-f36ca2</guid>
+      <pubDate>Thu, 10 Dec 2026 00:30:50 +0000</pubDate>
+      <description><![CDATA[<p>Phạm vi và nguyên tắc Ghi chú này tập trung vào hiệu năng web thực dụng, độ tin cậy DNS, bảo mật site tĩnh và cách chọn tài nguyên số phù hợp cho người dùng di động tại Việt Nam. Mục tiêu là giảm độ trễ, tăng khả năng chịu lỗi và giữ bề mặt rủi ro ở mức thấp. Với môi trường mạng đôi khi chập chờn, ưu tiên đầu tiên là đo trước khi sửa: dùng WebPageTest, Lighthouse, Chrome DevTools và log CDN để xác định điểm nghẽn thật sự thay vì đoán theo cảm giác. Một nguyên tắc hữu ích là tách ba lớp vấn đề: m</p><p>Reference (pg nổ hũ): <a href="https://znakomstvanu.com/">https://znakomstvanu.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261210-f36ca2-ghi-ch-k-thu-t-t-i-u-web-t-nh-dns-1-1-1.mp3" length="321226" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Ghi chú kỹ thuật: tối ưu web tĩnh, DNS 1.1.1.1 và kết nối di động tại Việt Nam</title>
       <link>https://saigon88go.com/</link>
       <guid isPermaLink="false">ep-20261209-e53be2</guid>
       <pubDate>Wed, 09 Dec 2026 00:32:43 +0000</pubDate>
