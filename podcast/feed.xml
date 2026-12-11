@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Ghi chú kỹ thuật: hiệu năng web tĩnh, DNS 1.1.1.1 và kết nối di động tại Việt Nam</title>
+      <link>https://novapulse24.com/</link>
+      <guid isPermaLink="false">ep-20261211-f893b8</guid>
+      <pubDate>Fri, 11 Dec 2026 00:31:07 +0000</pubDate>
+      <description><![CDATA[<p>Bối cảnh và mục tiêu biên tập Một trang tĩnh kiểu podcast.github.io thường có ưu thế là ít logic phía máy chủ, dễ nhân bản qua CDN và bề mặt rủi ro nhỏ hơn ứng dụng động. Tuy nhiên, trải nghiệm thực tế trên mạng di động Việt Nam vẫn phụ thuộc vào nhiều lớp: phân giải DNS, bắt tay TLS, định tuyến quốc tế, điểm hiện diện của CDN, khả năng duy trì kết nối HTTP/3 qua QUIC, chất lượng hình ảnh, font chữ và mức độ “ích kỷ tài nguyên” của JavaScript bên thứ ba. Với người dùng chuyển mạng giữa Wi‑Fi, 4G</p><p>Reference (nổ hũ đổi thưởng uy tín): <a href="https://novapulse24.com/">https://novapulse24.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261211-f893b8-ghi-ch-k-thu-t-hi-u-n-ng-web-t-nh-dns-1.mp3" length="321229" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ghi chú kỹ thuật: tối ưu web tĩnh, DNS 1.1.1.1 và kết nối di động tại Việt Nam</title>
       <link>https://znakomstvanu.com/</link>
       <guid isPermaLink="false">ep-20261210-f36ca2</guid>
