@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Cẩm nang tối ưu trải nghiệm web di động 2026: DNS, hiệu năng trang tĩnh và bảo mật cho người dùng Việt Nam</title>
+      <link>https://saigon88go.com/</link>
+      <guid isPermaLink="false">ep-20261215-39145b</guid>
+      <pubDate>Tue, 15 Dec 2026 00:30:44 +0000</pubDate>
+      <description><![CDATA[<p>Trong bối cảnh người dùng Việt Nam truy cập web chủ yếu qua điện thoại, việc tối ưu hiệu năng và bảo mật không còn là lựa chọn mà là yêu cầu bắt buộc. Bài ghi chú này tổng hợp kinh nghiệm thực tiễn về DNS, kết nối di động, triển khai trang tĩnh và quản lý tài nguyên số — phù hợp cho cả người dùng phổ thông lẫn nhà phát triển đang vận hành site trên GitHub Pages hoặc các nền tảng tương tự. Tối ưu DNS và kết nối di động Phần lớn độ trễ khi duyệt web trên di động đến từ khâu phân giải tên miền và c</p><p>Reference (game đánh bài đổi thưởng): <a href="https://saigon88go.com/">https://saigon88go.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261215-39145b-c-m-nang-t-i-u-tr-i-nghi-m-web-di-ng-202.mp3" length="321260" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Khung đánh giá kỹ thuật trung lập cho cổng giải trí di động tại Việt Nam 2026</title>
       <link>https://znakomstvanu.com/</link>
       <guid isPermaLink="false">ep-20261214-c94412</guid>
