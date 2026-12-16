@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Ghi chú kỹ thuật: DNS 1.1.1.1, kết nối di động và bảo mật site tĩnh cho người dùng Việt Nam</title>
+      <link>https://novapulse24.com/</link>
+      <guid isPermaLink="false">ep-20261216-3add3a</guid>
+      <pubDate>Wed, 16 Dec 2026 00:30:53 +0000</pubDate>
+      <description><![CDATA[<p>Bối cảnh và mục tiêu Ghi chú này tập trung vào trải nghiệm truy cập nội dung số trên di động tại Việt Nam: mạng xoay quanh LTE/5G, Wi-Fi công cộng chất lượng không đều, thiết bị tầm trung chiếm đa số và định tuyến quốc tế có thể thêm độ trễ. Thay vì nhìn một chủ đề giải trí cụ thể, ta nên hỏi điều thực dụng hơn: trang tải nhanh chưa, phân giải DNS có ổn định không, phiên HTTPS có nhất quán không, tài nguyên bên thứ ba có làm tắc render không. Với site tĩnh phát hành qua GitHub Pages hoặc CDN tươ</p><p>Reference (link vào nohu90 mới nhất): <a href="https://novapulse24.com/">https://novapulse24.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261216-3add3a-ghi-ch-k-thu-t-dns-1-1-1-1-k-t-n-i-di-ng.mp3" length="321242" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cẩm nang tối ưu trải nghiệm web di động 2026: DNS, hiệu năng trang tĩnh và bảo mật cho người dùng Việt Nam</title>
       <link>https://saigon88go.com/</link>
       <guid isPermaLink="false">ep-20261215-39145b</guid>
