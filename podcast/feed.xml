@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Cẩm nang kỹ thuật di động 2026: DNS, hiệu năng web tĩnh và bảo mật khi duyệt cổng giải trí tại Việt Nam</title>
+      <link>https://vnhub24.com/</link>
+      <guid isPermaLink="false">ep-20261217-e77c20</guid>
+      <pubDate>Thu, 17 Dec 2026 00:31:15 +0000</pubDate>
+      <description><![CDATA[<p>Bối cảnh sử dụng di động tại Việt Nam Phần lớn trải nghiệm web giải trí tương tác hiện nay diễn ra trên mạng di động, nơi chất lượng kết nối thay đổi mạnh giữa Wi‑Fi gia đình, 4G/5G ngoài trời, vùng phủ yếu và giờ cao điểm. Với người dùng Việt Nam, ba yếu tố quyết định cảm giác mượt là độ trễ phân giải tên miền, khả năng giữ phiên TCP/TLS ổn định khi chuyển cell, và dung lượng tài nguyên tải về trong lần đầu. Một trang tĩnh được build sạch, nén tốt và phục vụ qua CDN gần khu vực có thể đạt Time </p><p>Reference (game tài xỉu uy tín): <a href="https://vnhub24.com/">https://vnhub24.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261217-e77c20-c-m-nang-k-thu-t-di-ng-2026-dns-hi-u-n-n.mp3" length="321259" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Ghi chú kỹ thuật: DNS 1.1.1.1, kết nối di động và bảo mật site tĩnh cho người dùng Việt Nam</title>
       <link>https://novapulse24.com/</link>
       <guid isPermaLink="false">ep-20261216-3add3a</guid>
