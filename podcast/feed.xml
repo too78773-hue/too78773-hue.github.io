@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Cẩm nang hiệu năng web và kết nối di động: DNS, bảo mật tĩnh và nguồn tài nguyên số</title>
+      <link>https://novapulse24.com/</link>
+      <guid isPermaLink="false">ep-20261218-2b3e98</guid>
+      <pubDate>Fri, 18 Dec 2026 00:30:32 +0000</pubDate>
+      <description><![CDATA[<p>Nguyên tắc đo lường trước khi tối ưu Hiệu năng web chỉ nên được cải thiện khi có dữ liệu. Trên thiết bị di động tại Việt Nam, mạng 4G/5G và Wi‑Fi công cộng thường biến động theo khu vực, nhà mạng, thời điểm và mức tải của máy chủ. Vì vậy, hãy ghi lại ba chỉ số nền: thời gian tải trang hoàn chỉnh, LCP, INP/CLS và số request chặn render. Dùng Chrome DevTools ở chế độ CPU throttling, Network throttling và kích thước màn hình mobile để mô phỏng điều kiện thực tế. Không nên kết luận một thay đổi tốt </p><p>Reference (nổ hũ miễn phí): <a href="https://novapulse24.com/">https://novapulse24.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261218-2b3e98-c-m-nang-hi-u-n-ng-web-v-k-t-n-i-di-ng-d.mp3" length="321235" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cẩm nang kỹ thuật di động 2026: DNS, hiệu năng web tĩnh và bảo mật khi duyệt cổng giải trí tại Việt Nam</title>
       <link>https://vnhub24.com/</link>
       <guid isPermaLink="false">ep-20261217-e77c20</guid>
