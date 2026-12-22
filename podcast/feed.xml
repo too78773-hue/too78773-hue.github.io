@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Tối ưu 60FPS trên APK/iOS và kết nối di động cho web tĩnh tại Việt Nam</title>
+      <link>https://saigon88go.com/</link>
+      <guid isPermaLink="false">ep-20261222-03533a</guid>
+      <pubDate>Tue, 22 Dec 2026 00:30:48 +0000</pubDate>
+      <description><![CDATA[<p>Phạm vi và nguyên tắc biên tập Ghi chú này tập trung vào hiệu năng web, trải nghiệm 60FPS trên Android APK và iOS, DNS 1.1.1.1, cùng an ninh cho static site. Theo chuẩn biên tập trung lập, bài không chèn liên kết ngoài, cụm từ quảng bá hoặc nội dung cần kiểm duyệt bổ sung; mọi ví dụ chỉ mang tính kỹ thuật. Nền tảng 60FPS: đo trước, tối ưu sau Mục tiêu 60FPS nghĩa là ngân sách khoảng 16.7ms cho mỗi khung hình, gồm input, logic, render và composite. Trên Android APK, bật GPU rendering profile hoặc</p><p>Reference (nổ hũ tặng thưởng): <a href="https://saigon88go.com/">https://saigon88go.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261222-03533a-t-i-u-60fps-tr-n-apk-ios-v-k-t-n-i-di-ng.mp3" length="321214" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tối ưu DNS 1.1.1.1 và kết nối di động cho web tĩnh trên iOS/Android</title>
       <link>https://vnhub24.com/</link>
       <guid isPermaLink="false">ep-20261221-dd8797</guid>
