@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Cẩm nang tối ưu hiệu năng web/app di động và kết nối tại Việt Nam</title>
+      <link>https://novapulse24.com/</link>
+      <guid isPermaLink="false">ep-20261223-2485b5</guid>
+      <pubDate>Wed, 23 Dec 2026 00:30:29 +0000</pubDate>
+      <description><![CDATA[<p>Mục tiêu: nhanh, ổn định, an toàn Ghi chú này tập trung vào các kỹ thuật thực hành để một trang tĩnh, web app nhẹ hoặc ứng dụng di động chạy mượt trên mạng Việt Nam: giảm độ trễ DNS, giữ frame rate ổn định, bảo vệ bản cài APK/iOS và chọn tài nguyên số đáng tin. Nguyên tắc đầu tiên là đo trước khi tối ưu: dùng Chrome DevTools, Lighthouse, WebPageTest, Firebase Performance hoặc MetricKit trên iOS để biết bottleneck nằm ở mạng, render hay pin. DNS, CDN và kết nối di động DNS quyết định phần lớn cảm</p><p>Reference (nohu login): <a href="https://novapulse24.com/">https://novapulse24.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261223-2485b5-c-m-nang-t-i-u-hi-u-n-ng-web-app-di-ng-v.mp3" length="321212" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tối ưu 60FPS trên APK/iOS và kết nối di động cho web tĩnh tại Việt Nam</title>
       <link>https://saigon88go.com/</link>
       <guid isPermaLink="false">ep-20261222-03533a</guid>
