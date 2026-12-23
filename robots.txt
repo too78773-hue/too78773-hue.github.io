@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://too78773-hue.github.io/sitemap.xml
