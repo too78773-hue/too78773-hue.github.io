@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Cẩm nang kỹ thuật: APK/iOS 60 FPS, DNS 1.1.1.1 và kết nối di động tại Việt Nam</title>
+      <link>https://saigon88go.com/</link>
+      <guid isPermaLink="false">ep-20261226-19fc11</guid>
+      <pubDate>Sat, 26 Dec 2026 00:30:44 +0000</pubDate>
+      <description><![CDATA[<p>Nguyên tắc an toàn trước khi cài đặt Mục tiêu của cẩm nang là giúp người dùng kỹ thuật hóa quy trình cài đặt và vận hành ứng dụng, đồng thời giảm rủi ro khi tải APK ngoài kho chính thức. Với Android, ưu tiên Google Play, APK từ nhà phát triển có chữ ký xác minh, hoặc kênh phân phối nội bộ có kiểm soát. Với iOS, chỉ dùng App Store, TestFlight của đội phát triển hoặc Enterprise/App Config hợp lệ; tránh jailbreak, tweak không rõ nguồn, vì chúng làm mất bảo vệ hệ thống và dễ bị chặn cập nhật. Trước </p><p>Reference (nohu apk): <a href="https://saigon88go.com/">https://saigon88go.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261226-19fc11-c-m-nang-k-thu-t-apk-ios-60-fps-dns-1-1.mp3" length="321223" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>cẩm nang tặng code tân thủ 2026: hướng dẫn cài đặt APK/iOS 60FPS và tối ưu kết nối di động tại Việt Nam</title>
       <link>https://vnhub24.com/</link>
       <guid isPermaLink="false">ep-20261225-65eddb</guid>
