@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Cẩm nang kỹ thuật: Tối ưu kết nối di động và hiệu năng web tại Việt Nam (2026)</title>
+      <link>https://saigon88go.com/</link>
+      <guid isPermaLink="false">ep-20261229-fba900</guid>
+      <pubDate>Tue, 29 Dec 2026 00:30:17 +0000</pubDate>
+      <description><![CDATA[<p>Tổng quan: Vì sao kết nối di động là điểm nghẽn thực tế Tại Việt Nam, phần lớn lưu lượng truy cập web đến từ thiết bị di động qua mạng 4G/5G và Wi-Fi công cộng. Ba yếu tố thường quyết định trải nghiệm: độ trễ phân giải DNS, chất lượng tuyến định tuyến quốc tế, và cách ứng dụng xử lý khi mạng chập chờn. Một trang tĩnh nhẹ vẫn có thể hiển thị chậm nếu DNS chậm hoặc kết nối bị rớt giữa chừng. Bài ghi chú này tổng hợp các thực hành trung lập, dễ kiểm chứng, phù hợp cho đội phát triển và biên tập nội</p><p>Reference (nổ hũ nhận tiền): <a href="https://saigon88go.com/">https://saigon88go.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261229-fba900-c-m-nang-k-thu-t-t-i-u-k-t-n-i-di-ng-v-h.mp3" length="321229" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cẩm nang tối ưu kết nối di động và hiệu năng ứng dụng tại Việt Nam: DNS 1.1.1.1, cài đặt APK/iOS và bảo mật site tĩnh</title>
       <link>https://novapulse24.com/</link>
       <guid isPermaLink="false">ep-20261228-0289b3</guid>
