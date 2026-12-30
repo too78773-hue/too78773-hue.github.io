@@ -19,6 +19,17 @@
     <itunes:image href="https://too78773-hue.github.io/podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
+      <title>Cẩm nang nhận tặng code tân thủ và kiểm chứng tốc độ thanh khoản VietQR 30 giây 2026: Ghi chú kỹ thuật cho web tĩnh</title>
+      <link>https://znakomstvanu.com/</link>
+      <guid isPermaLink="false">ep-20261230-1db6ff</guid>
+      <pubDate>Wed, 30 Dec 2026 00:30:21 +0000</pubDate>
+      <description><![CDATA[<p>Bối cảnh và mục tiêu Trong năm 2026, các cổng thông tin tài nguyên số thường xuyên phát hành mã ưu đãi cho người dùng mới và yêu cầu kiểm chứng tốc độ thanh khoản VietQR trong 30 giây. Để nội dung hiển thị ổn định trên mọi thiết bị, một site tĩnh (static site) là lựa chọn hợp lý: ít phụ thuộc máy chủ, dễ triển khai qua GitHub Pages, CDN và dễ kiểm toán bảo mật. Tuy nhiên, site tĩnh vẫn cần được tối ưu hiệu năng, DNS, kết nối di động và quy trình xác thực dữ liệu để tránh sai lệch khi người dùng </p><p>Reference (nohu90 đăng nhập): <a href="https://znakomstvanu.com/">https://znakomstvanu.com/</a></p>]]></description>
+      <enclosure url="https://too78773-hue.github.io/podcast/ep-20261230-1db6ff-c-m-nang-nh-n-t-ng-code-t-n-th-v-ki-m-ch.mp3" length="321270" type="audio/mpeg" />
+      <itunes:author>Minh Khoa Notes</itunes:author>
+      <itunes:duration>00:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cẩm nang kỹ thuật: Tối ưu kết nối di động và hiệu năng web tại Việt Nam (2026)</title>
       <link>https://saigon88go.com/</link>
       <guid isPermaLink="false">ep-20261229-fba900</guid>
